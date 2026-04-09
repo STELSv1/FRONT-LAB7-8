@@ -1,0 +1,17 @@
+[
+  {
+    "id": "4d23c9ef-da92-44d1-ab03-445e0b6cccbb",
+    "inventory_name": "Ноутбук Lenovo Legion 5 15IRX10",
+    "description": "Дисплей: 15,1\", WQXGA (2560x1600), OLED, 165 Гц, Глянцеве покриття; Процесор: Intel® Core™ i9-14900HX (кеш 36 МБ, до 5,8 ГГц); Оперативна пам'ять: 32ГБ, DDR5-5600 МГц; Пам'ять (постійна): SSD, 1024ГБ; Графічний адаптер: Дискретний, NVIDIA® GeForce RTX™ 5070, 8192 МБ;",
+    "photo": "2e170647-bd7f-4e12-9a23-75f0b44412da.webp",
+    "createdAt": "2026-04-09T11:28:21.758Z"
+  },
+  {
+    "id": "dbc6d903-1fde-462b-861c-ccf75b0aabd8",
+    "inventory_name": "Миша Razer Deathadder Essential Black",
+    "description": "Характеристики сенсора:Тип сенсора: оптичний Роздільна здатність, DPI: 6400; Розмір миші, мм: 127x73x43Вага миші, г: 96",
+    "photo": "2e84d951-8af7-4053-b388-12090e0509b8.jpg",
+    "createdAt": "2026-04-09T11:57:43.628Z",
+    "updatedAt": "2026-04-09T12:20:42.093Z"
+  }
+]
